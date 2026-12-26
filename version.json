@@ -1,0 +1,1 @@
+{"ver": "2026-12-26a", "note": "修复 Gemini 小手机报 args must be an object：不带参数的工具也有一个参数了"}
